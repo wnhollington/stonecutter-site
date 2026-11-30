@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Connecting Oura · Stonecutter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a class="mark" href="./">stonecutter.</a>
+<h1 id="title">Connecting Oura</h1>
+<p id="message">One moment.</p>
+</main>
+<script>
+// Oura sends the person here after they sign in. This page keeps nothing: it passes the answer straight on
+// to the Stonecutter server that started the sign-in, which is named in the second part of `state`.
+(function () {
+  var state = new URLSearchParams(location.search).get('state') || '';
+  var server = '';
+  try { server = atob((state.split('.')[1] || '').replace(/-/g, '+').replace(/_/g, '/')); } catch (error) { server = ''; }
+  // Only a server on a home network is accepted, so a made-up link cannot send the answer somewhere else.
+  var home = /^https:\/\/(10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3})(:\d{1,5})?$/;
+  if (home.test(server)) {
+    location.replace(server + '/api/oura/callback' + location.search);
+    return;
+  }
+  document.getElementById('title').textContent = 'Oura was not connected';
+  document.getElementById('message').textContent = 'This link did not come from Stonecutter. Go back to the app and choose Connect Oura again.';
+})();
+</script>
+</body>
+</html>
