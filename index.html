@@ -3,24 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stonecutter</title>
-<meta name="description" content="Stonecutter is a training and nutrition app built on small daily improvements.">
-<link rel="stylesheet" href="style.css">
+<title>Stonecutter: train and eat well, one ordinary day at a time</title>
+<meta name="description" content="Stonecutter builds your workouts from the equipment you own, sets food targets from your own numbers, and reads last night's sleep to decide how hard today should be.">
+<link rel="canonical" href="https://getstonecutter.com/">
+<meta name="theme-color" content="#F1EEE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0D0C" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stonecutter">
+<meta property="og:description" content="Extraordinary lives are built one ordinary day at a time. Train with purpose. Eat well. Rest deeply.">
+<meta property="og:url" content="https://getstonecutter.com/">
+<meta property="og:image" content="https://getstonecutter.com/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
 </head>
 <body>
+<header class="wrap">
+<a class="mark" href="./"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon class="stone" points="17,63 28,31 51,13 77,23 87,53 74,83 37,89"/><polygon class="cut" points="56,11 45,38 59,46 44,67 53,91 48,91 39,66 54,47 40,39 51,11"/></svg>stonecutter.</a>
+</header>
+
 <main>
-<a class="mark" href="./"><img src="mark.svg" alt="">stonecutter.</a>
+<section class="wrap hero">
+<div>
 <h1>Extraordinary lives are built one ordinary day at a time.</h1>
 <p class="lead">Train with purpose. Eat well. Rest deeply.</p>
-<p>Stonecutter is a training and nutrition app. It builds workouts around the equipment you own, sets food targets from your own numbers, and uses what your watch or ring measures to adjust the day's plan.</p>
-<p>The name comes from Jacob Riis: a stonecutter hammers a rock a hundred times without a crack showing, and at the hundred and first blow it splits. It was not that blow that did it, but all that had gone before.</p>
+<p class="about">Stonecutter is one app for training and for food. It plans today from what you own, what you have already done, and how you slept.</p>
+<p class="status">In private development. Not yet available.</p>
+</div>
+<div class="phone"><img src="img/today.webp" width="840" height="1821" alt="The Today screen: a line from Marcus Aurelius, last night's sleep and heart-rate variability in the usual range, and a full-body workout of six exercises built for a home gym."></div>
+</section>
+
+<section class="wrap part">
+<div>
+<p class="label">Train</p>
+<h2>A workout built for the gym you actually have.</h2>
+<p>Tell Stonecutter what is in your garage or your gym: kettlebells, dumbbells, a pull-up bar, rings, a sandbag. Every workout uses only that, and gives the most to whatever has had the least work this week.</p>
+<ul>
+<li>Targets come from your own logs. Reach the top of the range on every set and the weight goes up a step.</li>
+<li>The rest between sets counts down on your Lock Screen.</li>
+<li>Conditioning days run on a round timer: boxing, kettlebells, a rope.</li>
+</ul>
+</div>
+<div class="phone"><img src="img/workout.webp" width="840" height="1821" loading="lazy" alt="A workout in progress: reverse lunges with last time's sets beside today's, the first set logged, and a two-minute rest counting down."></div>
+</section>
+
+<section class="wrap part flip">
+<div>
+<p class="label">Eat</p>
+<h2>Food targets from your own numbers.</h2>
+<p>Calories and protein are worked out from your body and your goal, then corrected by what the scale and your diary actually show.</p>
+<ul>
+<li>Log by search, by barcode, or from a photo of the plate.</li>
+<li>A week of meals and a grocery list, built from food you like and food you already have at home.</li>
+<li>Protein, carbs, and fat for each meal, so you can see where the day went.</li>
+</ul>
+</div>
+<div class="phone"><img src="img/food.webp" width="840" height="1821" loading="lazy" alt="The food diary: 730 calories left of a 1,940 target, protein, carbs, and fat against their targets, and breakfast and lunch logged."></div>
+</section>
+
+<section class="wrap part">
+<div>
+<p class="label">Recover</p>
+<h2>Last night decides how hard today is.</h2>
+<p>Stonecutter reads sleep, heart-rate variability, and resting heart rate from Garmin, Oura, or Apple Health, and sets last night against your own last four weeks.</p>
+<ul>
+<li>In your usual range: train as planned.</li>
+<li>Below your normal: a lighter version of the workout is one tap away.</li>
+<li>Rules of thumb you can read, not a score you are asked to trust.</li>
+</ul>
+</div>
+<div class="phone"><img src="img/recover.webp" width="840" height="1821" loading="lazy" alt="Last night at a glance: a sleep score of 74, then heart-rate variability, sleep, and resting heart rate each marked against the person's own usual range."></div>
+</section>
+
+<section class="story">
+<div class="wrap">
+<p class="label">The name</p>
+<blockquote>
+<p>When it didn&rsquo;t seem to help, I would go and look at a <span class="keep">stone-cutter</span> hammering away at his rock perhaps a hundred times without as much as a crack showing in it. Yet at the hundred and first blow it would split in two, and I knew it was not that blow that did it, but all that had gone before together.</p>
+<cite>Jacob Riis, <i>The Making of an American</i>, 1901</cite>
+</blockquote>
 <p class="signature">1% better every day.</p>
-<h2>Status</h2>
-<p>Stonecutter is in private development and is not yet available to the public.</p>
-<h2>Contact</h2>
-<p>Stonecutter is run by W. Neal Hollington. Write to <a href="mailto:support@getstonecutter.com">support@getstonecutter.com</a>.</p>
-<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
+</div>
+</section>
+
+<section class="wrap plain">
+<div>
+<h3>It uses what you own.</h3>
+<p>No plan that assumes a commercial gym. Change what you have and the workouts change with it.</p>
+</div>
+<div>
+<h3>Its rules are written down.</h3>
+<p>Every target and every verdict says how it was reached, in plain words.</p>
+</div>
+<div>
+<h3>Your data is yours.</h3>
+<p>Nothing is sold, and there are no ads or trackers. Delete your account and everything goes with it.</p>
+</div>
+</section>
 </main>
+
+<footer>
+<div class="wrap">
+<nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="mailto:support@getstonecutter.com">support@getstonecutter.com</a></nav>
+<p>Stonecutter is run by W. Neal Hollington. It gives general training and nutrition guidance, not medical advice.</p>
+<p>Garmin, Oura, and Apple Health are trademarks of their owners, who have no connection with Stonecutter. Exercise data by <a href="https://repdb.co">RepDB (repdb.co)</a>. Screens show sample data.</p>
+</div>
+</footer>
 </body>
 </html>
