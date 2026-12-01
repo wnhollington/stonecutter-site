@@ -1,5 +1,6 @@
 # Sent with every page by Cloudflare Pages. GitHub Pages, where these were first published, ignores this file.
 /*
+  Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer
