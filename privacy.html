@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Stonecutter</title>
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
 </head>
 <body>
 <main>
-<a class="mark" href="./">stonecutter.</a>
+<a class="mark" href="./"><img src="mark.svg" alt="">stonecutter.</a>
 <h1>Privacy policy</h1>
 <p class="meta">Effective November 30, 2026</p>
 <p class="lead">This policy says what Stonecutter collects, where it is kept, who else sees it, how long it is kept, and how to have it deleted.</p>
@@ -25,7 +26,8 @@
 <p>We do not collect your location, your contacts, or advertising identifiers, and the app contains no advertising or analytics trackers.</p>
 
 <h2>Where it is kept</h2>
-<p>On a database server operated by W. Neal Hollington. The app talks to it over an encrypted connection. Backups of the database are kept on the same server; the seven most recent are kept, so information you delete can remain in a backup until that backup is replaced. Backups never include data from Oura.</p>
+<p><strong>On our server.</strong> The server and its database run at Render, a hosting company, in the United States. The app talks to the server over an encrypted connection. Render keeps continuous backups of the database for a short recovery period of up to seven days. Information you delete, including data from Oura, is removed from the database at once but can remain in those backups until they expire.</p>
+<p><strong>On your phone.</strong> So that the app can open, and a workout can be logged, without a connection, the app keeps a copy of your training data, food diary, and Garmin figures on your phone. Data from Oura is never copied to the phone. A workout logged without a connection is kept on the phone until it has been sent. The copy is removed when you sign out, and everything is removed when you delete your account.</p>
 
 <h2>Who else receives your information</h2>
 <p>We do not sell your information or share it for advertising. It leaves our server only in these cases:</p>
@@ -33,6 +35,8 @@
 <li><strong>The AI coach.</strong> When you ask the coach a question, ask for a review, or build a meal plan, a summary is sent to the AI provider the server is set up with (OpenAI or Anthropic). The summary holds your training profile and equipment, recent workouts and activities, weigh-ins, daily food totals, food preferences, notes you have written, and daily figures from Garmin. It does not hold your name, email address, or account identifier. <strong>Data from Oura is never sent to an AI provider.</strong></li>
 <li><strong>Photos of food.</strong> When you log food from a photo, that photo is sent to the same AI provider to be read. Nothing else about you goes with it, and we do not keep the photo.</li>
 <li><strong>Food databases.</strong> The words or barcode you search for are sent to the USDA's FoodData Central and, for barcodes, to Open Food Facts. They are sent from our server and are not tied to you.</li>
+<li><strong>Our hosting company.</strong> Render stores the database and runs the server on our behalf, as described above.</li>
+<li><strong>App updates.</strong> The app checks Expo's update service for new versions of itself. That request carries the app's version and your network address, and nothing from your account.</li>
 <li><strong>The law.</strong> If a court order or other legal process requires it.</li>
 </ul>
 
@@ -43,7 +47,7 @@
 <li><strong>How it gets here.</strong> After you sign in, Oura's answer is passed back to the Stonecutter app on your own device, which hands it to the Stonecutter server. A page on this site may carry it on the way; that page keeps nothing.</li>
 <li><strong>What we use it for.</strong> To show you those figures, and to adjust the day's training guidance using Stonecutter's own rules. It is not used for advertising, is not shared with anyone, and is not sent to an AI provider.</li>
 <li><strong>How long we keep it.</strong> Up to 90 days, which is what the comparisons with your own recent weeks need. Older Oura data is deleted automatically.</li>
-<li><strong>Stopping.</strong> You can disconnect Oura in the app at any time. All data we hold from Oura is deleted at once, along with the access Oura gave us, which is stored encrypted until then and which we ask Oura to cancel. You can also withdraw access in your Oura account. If you ask us by email to delete your Oura data, we do so within 72 hours.</li>
+<li><strong>Stopping.</strong> You can disconnect Oura in the app at any time. All data we hold from Oura is deleted at once, along with the access Oura gave us, which is stored encrypted until then and which we ask Oura to cancel. You can also withdraw access in your Oura account. If you ask us by email to delete your Oura data, we delete it from the database within 72 hours; the hosting company's backups expire as described under "Where it is kept".</li>
 </ul>
 
 <h2>Garmin</h2>

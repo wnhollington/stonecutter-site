@@ -1,14 +1,16 @@
-:root { color-scheme: dark; }
+:root { color-scheme: light; --ink: #22382C; --body: #3F5247; --muted: #6B7A71; --paper: #F1EEE6; --line: #D9D5C9; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #0C0D0C; color: #F3EFE8; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
 main { max-width: 680px; margin: 0 auto; padding: 56px 24px 96px; }
-a { color: #F3EFE8; text-underline-offset: 3px; }
-.mark { font-family: Georgia, "Times New Roman", serif; font-size: 34px; color: #B7F35B; text-decoration: none; letter-spacing: -0.5px; }
-h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 40px; line-height: 1.15; margin: 40px 0 12px; letter-spacing: -0.5px; }
-h2 { font-size: 20px; margin: 40px 0 8px; }
-p, li { color: #C9C5BC; }
+a { color: var(--ink); text-underline-offset: 3px; }
+.mark { display: inline-flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 600; color: var(--ink); text-decoration: none; letter-spacing: -0.4px; }
+.mark img { width: 38px; height: 38px; display: block; }
+h1 { font-weight: 600; font-size: 38px; line-height: 1.18; margin: 44px 0 14px; letter-spacing: -0.8px; }
+h2 { font-size: 20px; margin: 40px 0 8px; letter-spacing: -0.2px; }
+p, li { color: var(--body); }
 li { margin: 6px 0; }
-strong { color: #F3EFE8; font-weight: 600; }
+strong { color: var(--ink); font-weight: 600; }
 .lead { font-size: 19px; }
-.meta { color: #8B887F; font-size: 15px; }
-nav { margin-top: 56px; padding-top: 20px; border-top: 1px solid #2A2D2B; display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+.meta { color: var(--muted); font-size: 15px; }
+.signature { color: var(--ink); font-weight: 600; font-size: 19px; margin-top: 28px; }
+nav { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
